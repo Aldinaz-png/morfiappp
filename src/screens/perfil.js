@@ -59,7 +59,7 @@ const ProfileScreen = () => {
       <View style={styles.header}>
         <View style={styles.avatarContainer}>
           <Image
-            source={{ uri: "https://i.pravatar.cc/150?img=5" }}
+            source={{ uri: "" }}
             style={styles.avatar}
           />
         </View>
@@ -109,31 +109,6 @@ const ProfileScreen = () => {
         ))}
       </View>
 
-      {/* Sección Mis colecciones */}
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Mis colecciones</Text>
-        <View style={styles.collectionsGrid}>
-          {collections.map((item) => (
-            <View key={item.id} style={styles.collectionCard}>
-              <Text style={styles.collectionName}>{item.name}</Text>
-              <Text style={styles.collectionCount}>{item.count} recetas</Text>
-            </View>
-          ))}
-        </View>
-      </View>
-
-      {/* Mensaje de motivación */}
-      <View style={styles.motivationContainer}>
-        <Text style={styles.motivationText}>¡Sigue así!</Text>
-        <Text style={styles.motivationSubtext}>
-          Llevas 12 recetas compartidas esta semana.
-        </Text>
-        <TouchableOpacity style={styles.statsButton}>
-          <Text style={styles.statsButtonText}>Ver estadísticas</Text>
-        </TouchableOpacity>
-      </View>
-
-      <View style={{ height: 40 }} />
     </ScrollView>
   );
 };

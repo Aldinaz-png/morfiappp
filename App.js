@@ -5,7 +5,7 @@ import { StatusBar } from "expo-status-bar";
 import { Ionicons } from "@expo/vector-icons";
 
 // Importar las pantallas
-import HomeScreen from "./src/screens/inicio";
+import HomeScreen from "./src/screens/Inicio";
 import ExploreScreen from "./src/screens/explorar";
 import SavedScreen from "./src/screens/guardadas";
 import ProfileScreen from "./src/screens/perfil";
